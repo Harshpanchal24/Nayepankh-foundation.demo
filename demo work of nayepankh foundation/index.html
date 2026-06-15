@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>NayePankh Foundation – Wings of Change</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Naye<span>Pankh</span> Foundation</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#work">Our Work</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#join">Volunteer</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-r">
+    <button class="toggle" onclick="toggleDark()">🌙</button>
+    <a href="#join" class="btn-nav">Donate</a>
+    <button class="ham" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mob" id="mob">
+  <ul>
+    <li><a href="#about" onclick="closeMob()">About</a></li>
+    <li><a href="#work" onclick="closeMob()">Our Work</a></li>
+    <li><a href="#gallery" onclick="closeMob()">Gallery</a></li>
+    <li><a href="#join" onclick="closeMob()">Volunteer</a></li>
+    <li><a href="#contact" onclick="closeMob()">Contact</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <div class="fi">
+      <span class="tag">🕊️ Registered NGO · UP Govt</span>
+      <h1 class="hero-h1">Together, let's bring a<br/><em>smile on their faces</em></h1>
+      <p class="hero-p">NayePankh Foundation works for the welfare of underprivileged communities — through education, food, clothing, and compassion.</p>
+      <div class="cta-row">
+        <a href="#join" class="btn-g">Donate Now</a>
+        <a href="#join" class="btn-w">Become a Volunteer</a>
+      </div>
+    </div>
+    <div class="stats fi" style="transition-delay:.15s">
+      <div class="stat"><span class="stat-n" data-target="5000">0</span><span class="stat-l">Lives Touched</span></div>
+      <div class="stat"><span class="stat-n" data-target="300">0</span><span class="stat-l">Volunteers</span></div>
+      <div class="stat"><span class="stat-n" data-target="120">0</span><span class="stat-l">Events Done</span></div>
+      <div class="stat"><span class="stat-n" data-target="8">0</span><span class="stat-l">Years Active</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-img fi">
+        <img src="members.jpg" alt="Children learning" loading="lazy"/>
+        <span class="badge">Est. Since 2016</span>
+      </div>
+      <div class="fi" style="transition-delay:.1s">
+        <span class="label">Who We Are</span>
+        <h2 class="h2">We believe in the power of humanity</h2>
+        <p class="about-body">
+          <p style="color:var(--muted);font-size:.93rem;margin-bottom:.9rem">NayePankh Foundation is a registered NGO committed to creating a more equitable society. We work directly with underprivileged communities across Uttar Pradesh, providing essential support and long-term opportunities.</p>
+          <p style="color:var(--muted);font-size:.93rem;margin-bottom:.9rem">Our volunteers come from all walks of life — united by one belief: every person deserves dignity, education, and a meal.</p>
+        </p>
+        <div class="chips">
+          <span class="chip">📚 Education</span>
+          <span class="chip">🍚 Food Distribution</span>
+          <span class="chip">👕 Clothing Drives</span>
+          <span class="chip">💡 Awareness</span>
+          <span class="chip">🤝 Community</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="wrap">
+    <div class="fi">
+      <span class="label">Our Work</span>
+      <h2 class="h2">Areas we focus on</h2>
+      <p class="sub">Every initiative is driven by real community needs, identified by our on-ground volunteers.</p>
+    </div>
+    <div class="cards">
+      <div class="card fi">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80" alt="Education" loading="lazy"/></div>
+        <div class="card-body"><h3>📚 Education Support</h3><p>Free tutoring, stationery drives and scholarship assistance for children from low-income families.</p></div>
+      </div>
+      <div class="card fi" style="transition-delay:.07s">
+        <div class="card-img"><img src="Food.jpg" alt="Food" loading="lazy"/></div>
+        <div class="card-body"><h3>🍚 Food Distribution</h3><p>Weekly meal drives ensuring no family in our network goes to bed hungry.</p></div>
+      </div>
+      <div class="card fi" style="transition-delay:.14s">
+        <div class="card-img"><img src="health.jpg" alt="Health" loading="lazy"/></div>
+        <div class="card-body"><h3>🏥 Health Camps</h3><p>Free medical check-up camps with partnered doctors for underserved populations.</p></div>
+      </div>
+      <div class="card fi" style="transition-delay:.21s">
+        <div class="card-img"><img src="skill.jpg" alt="Skills" loading="lazy"/></div>
+        <div class="card-body"><h3>🌱 Skill Development</h3><p>Workshops to help youth gain employable skills and dignified livelihoods.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="gal-head fi">
+      <span class="label">Gallery</span>
+      <h2 class="h2">Moments from the ground</h2>
+    </div>
+    <div class="gallery">
+      <div class="gal-item tall fi"><img src="logo.jpg" alt="kids" loading="lazy"/></div>
+      <div class="gal-item fi" style="transition-delay:.06s"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80" alt="education" loading="lazy"/></div>
+      <div class="gal-item fi" style="transition-delay:.1s"><img src="community.jpg" alt="community" loading="lazy"/></div>
+      <div class="gal-item fi" style="transition-delay:.14s"><img src="health.jpg" alt="health" loading="lazy"/></div>
+      <div class="gal-item fi" style="transition-delay:.18s"><img src="Food.jpg" alt="food" loading="lazy"/></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN / DONATE -->
+<section id="join">
+  <div class="join-inner">
+    <div class="fi">
+      <span class="label" style="color:rgba(255,255,255,.5)">Get Involved</span>
+      <h2 class="h2">Be money, skill, or your time</h2>
+      <p class="sub">We don't ask for much — every contribution creates ripples that change lives.</p>
+      <div class="feats">
+        <div class="feat"><div class="feat-ic">📝</div><div class="feat-t"><h4>Register as Volunteer</h4><p>Join our growing network of 300+ active volunteers.</p></div></div>
+        <div class="feat"><div class="feat-ic">📋</div><div class="feat-t"><h4>Get Assigned Tasks</h4><p>Participate in events based on your availability.</p></div></div>
+        <div class="feat"><div class="feat-ic">🏆</div><div class="feat-t"><h4>Download Certificate</h4><p>Receive an official certificate of appreciation.</p></div></div>
+        <div class="feat"><div class="feat-ic">💳</div><div class="feat-t"><h4>Donate Securely</h4><p>100% of your donation goes to community programmes.</p></div></div>
+      </div>
+    </div>
+    <div class="form-box fi" style="transition-delay:.1s">
+      <h3>Join the Foundation</h3>
+      <div class="fg"><label>Full Name</label><input type="text" placeholder="Your name" id="vn"/></div>
+      <div class="fg"><label>Email</label><input type="email" placeholder="you@email.com" id="ve"/></div>
+      <div class="fg"><label>Phone</label><input type="tel" placeholder="+91 98765 43210" id="vp"/></div>
+      <div class="fg"><label>I want to</label>
+        <select id="vt">
+          <option value="">Choose an option</option>
+          <option>Volunteer my time</option>
+          <option>Make a donation</option>
+          <option>Both — volunteer & donate</option>
+          <option>Organise an event</option>
+        </select>
+      </div>
+      <div class="fg"><label>Message (optional)</label><textarea placeholder="Tell us about yourself..." id="vm"></textarea></div>
+      <button class="btn-sub" onclick="submitVol()">Submit ✓</button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="fi">
+      <span class="label">Contact Us</span>
+      <h2 class="h2">Let's connect</h2>
+      <p class="sub">Reach out for donations, partnerships, media or volunteering queries.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="fi">
+        <div class="c-detail"><div class="c-ic">🌐</div><div><h4>Website</h4><p><a href="https://nayepankh.com/" target="_blank" style="color:var(--green)">nayepankh.com</a></p></div></div>
+        <div class="c-detail"><div class="c-ic">📍</div><div><h4>Location</h4><p>Lucknow, Uttar Pradesh, India</p></div></div>
+        <div class="c-detail"><div class="c-ic">📧</div><div><h4>Email</h4><p>nayepankh123@gmail.com</p></div></div>
+        <div class="c-detail"><div class="c-ic">🏛️</div><div><h4>Registration</h4><p>UP GOVT · 80G · 12A Registered</p></div></div>
+      </div>
+      <div class="fi" style="transition-delay:.1s">
+        <div class="fg"><label>Name</label><input type="text" placeholder="Full name" id="cn"/></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="you@email.com" id="ce"/></div>
+        <div class="fg"><label>Message</label><textarea placeholder="How can we help you?" id="cm" style="min-height:100px"></textarea></div>
+        <button class="btn-sub" onclick="submitContact()">Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft">
+    <div class="fb">
+      <h2>Naye<span>Pankh</span> Foundation</h2>
+      <p>An initiative dedicated to empowering India's underprivileged communities through education, food, and opportunity.</p>
+      <div class="soc">
+        <a href="https://nayepankh.com/" target="_blank">🌐</a>
+        <a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a>
+      </div>
+    </div>
+    <div class="fc"><h4>Navigate</h4><ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#work">Our Work</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#join">Volunteer</a></li>
+    </ul></div>
+    <div class="fc"><h4>Get Involved</h4><ul>
+      <li><a href="#join">Volunteer</a></li>
+      <li><a href="#join">Donate</a></li>
+      <li><a href="#contact">Partner With Us</a></li>
+      <li><a href="#contact">Media Queries</a></li>
+    </ul></div>
+    <div class="fc"><h4>Legal</h4><ul>
+      <li><a href="#">UP GOVT Registered</a></li>
+      <li><a href="#">80G Certificate</a></li>
+      <li><a href="#">12A Certificate</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+    </ul></div>
+  </div>
+  <div class="ft-bot">
+    <span>© 2026 NayePankh Foundation. All rights reserved.</span>
+    <span>Made with  by Harsh Panchal</span>
+  </div>
+</footer>
+
+<div id="toast"></div>
+<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// Dark mode
+function toggleDark(){
+  const h=document.documentElement,d=h.getAttribute('data-theme')==='dark';
+  h.setAttribute('data-theme',d?'light':'dark');
+  document.querySelector('.toggle').textContent=d?'🌙':'☀️';
+}
+// Mobile menu
+function toggleMenu(){document.getElementById('mob').classList.toggle('open')}
+function closeMob(){document.getElementById('mob').classList.remove('open')}
+
+// Scroll fade-in
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis')}),{threshold:.12});
+document.querySelectorAll('.fi').forEach(el=>io.observe(el));
+
+// Counter
+function count(el){
+  const t=+el.dataset.target,d=1500,s=t/(d/16);let c=0;
+  const tm=setInterval(()=>{
+    c=Math.min(c+s,t);
+    el.textContent=Math.floor(c).toLocaleString()+(t>=100?'+':'');
+    if(c>=t)clearInterval(tm);
+  },16);
+}
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){count(e.target);co.unobserve(e.target)}}),{threshold:.5});
+document.querySelectorAll('[data-target]').forEach(el=>co.observe(el));
+
+// Back to top
+window.addEventListener('scroll',()=>document.getElementById('btt').classList.toggle('on',scrollY>500));
+
+// Toast
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3200)}
+
+// Forms
+function submitVol(){
+  const n=vn.value.trim(),e=ve.value.trim(),tp=vt.value;
+  if(!n||!e||!tp){toast('⚠️ Please fill in all required fields.');return}
+  toast('✅ Thanks '+n+'! We\'ll reach out soon.');
+  [vn,ve,vp,vm].forEach(i=>i.value='');vt.selectedIndex=0;
+}
+function submitContact(){
+  const n=cn.value.trim(),e=ce.value.trim(),m=cm.value.trim();
+  if(!n||!e||!m){toast('⚠️ Please fill in all fields.');return}
+  toast('📩 Message sent! We\'ll reply within 48 hours.');
+  [cn,ce,cm].forEach(i=>i.value='');
+}
+</script>
+</body>
+</html>
